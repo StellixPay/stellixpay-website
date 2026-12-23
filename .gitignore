@@ -5,10 +5,10 @@
 !.env.local.example
 
 # Frontend environment files
-paystell-frontend/.env
-paystell-frontend/.env.*
-!paystell-frontend/.env.example
-!paystell-frontend/.env.local.example
+stellixpay-frontend/.env
+stellixpay-frontend/.env.*
+!stellixpay-frontend/.env.example
+!stellixpay-frontend/.env.local.example
 
 # Dependencies
 node_modules/
