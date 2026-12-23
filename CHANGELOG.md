@@ -1,4 +1,4 @@
-# PayStell Changelog
+# StellixPay Changelog
 
 ## Current Version: 0.1.0
 
