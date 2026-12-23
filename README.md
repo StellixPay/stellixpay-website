@@ -1,8 +1,8 @@
-# PayStell 💫
+# StellixPay 💫
 
 > Payment system for merchants powered by the Stellar network
 
-PayStell is a payment solution that enables merchants to accept payments on the Stellar network easily and securely. It leverages Stellar blockchain capabilities to offer fast, cost-effective, and reliable transactions.
+StellixPay is a payment solution that enables merchants to accept payments on the Stellar network easily and securely. It leverages Stellar blockchain capabilities to offer fast, cost-effective, and reliable transactions.
 
 ## 🚀 Features
 
@@ -22,10 +22,10 @@ PayStell is a payment solution that enables merchants to accept payments on the 
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourorganization/paystell.git
+git clone https://github.com/yourorganization/stellixpay.git
 
 # Install dependencies
-cd paystell/paystell-frontend
+cd stellixpay/stellixpay-frontend
 npm install
 
 # Set up environment variables
@@ -37,7 +37,7 @@ npm run dev
 
 ## 🤝 Contributing
 
-Contributions are welcome! Please read our [CONTRIBUTING GUIDE](https://github.com/PayStell/paystell-website/blob/main/CONTRIBUTORS_GUIDE.md) before submitting PRs.
+Contributions are welcome! Please read our [CONTRIBUTING GUIDE](https://github.com/StellixPay/stellixpay-website/blob/main/CONTRIBUTORS_GUIDE.md) before submitting PRs.
 
 1. Fork the project
 2. Create your feature branch (`git checkout -b feat/AmazingFeature`)
@@ -51,8 +51,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 💬 Community
 
-- [Telegram](https://t.me/paystelldev)
-- [x.com](https://x.com/paystell)
+- [Telegram](https://t.me/stellixpaydev)
+- [x.com](https://x.com/stellixpay)
 
 ## 🧑‍💻 Team
 - [Manuel Paredes](https://github.com/MPSxDev)
@@ -61,6 +61,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## ⭐ Support the Project
 
-If you find PayStell useful, please consider:
+If you find StellixPay useful, please consider:
 - Starring the repository
 - Sharing the project

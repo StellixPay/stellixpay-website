@@ -1,12 +1,12 @@
-# 🌟 Contributing Guide | PayStell
+# 🌟 Contributing Guide | StellixPay
 
 ## Welcome Contributors! 🚀
 
-We're thrilled you're interested in helping build PayStell! 🎉 Your passion and expertise can make a significant difference in our project's success. 👏
+We're thrilled you're interested in helping build StellixPay! 🎉 Your passion and expertise can make a significant difference in our project's success. 👏
 
 ## Why Contribute? 💡
 
-PayStell is an open-source project that thrives on community collaboration. By contributing, you:
+StellixPay is an open-source project that thrives on community collaboration. By contributing, you:
 - Gain real-world development experience
 - Build your portfolio
 - Help solve interesting technical challenges
@@ -16,7 +16,7 @@ PayStell is an open-source project that thrives on community collaboration. By c
 
 ### 1️⃣ Explore Open Issues 🔍
 
-- Visit our [GitHub Issues Page](https://github.com/PayStell/paystell-website/issues)
+- Visit our [GitHub Issues Page](https://github.com/StellixPay/stellixpay-website/issues)
 - Look for issues tagged with:
   - `good first issue` (perfect for new contributors)
   - `help wanted`
@@ -41,14 +41,14 @@ PayStell is an open-source project that thrives on community collaboration. By c
 
 ### 3️⃣ Fork the Repository 🍴
 
-- Navigate to the PayStell repository
+- Navigate to the StellixPay repository
 - Click the **Fork** button in the top-right corner
 - Create a copy of the repository under your GitHub account
 
 ### 4️⃣ Clone Your Fork 💻
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/paystell-website.git
+git clone https://github.com/YOUR_USERNAME/stellixpay-website.git
 ```
 - Replace `YOUR_USERNAME` with your actual GitHub username
 
@@ -127,8 +127,8 @@ git push origin your-branch-name
 ## Need Help? 🆘
 
 - Review project documentation
-- Check our [GitHub Issues](https://github.com/PayStell/paystell-website/issues)
+- Check our [GitHub Issues](https://github.com/StellixPay/stellixpay-website/issues)
 - Join our community discussions
-- Email: contributors@paystell.com
+- Email: contributors@stellixpay.com
 
-**Thank you for helping make PayStell even better!** 🌈🤖
+**Thank you for helping make StellixPay even better!** 🌈🤖
